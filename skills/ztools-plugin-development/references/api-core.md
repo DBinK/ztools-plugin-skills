@@ -1,5 +1,7 @@
 # 核心公开 API 参考
 
+> 官方出处：[公开 API 参考](https://docs.z-tools.top/ai-plugin-guide.html#%E5%85%AC%E5%BC%80-api-%E5%8F%82%E8%80%83)（独立页：[插件 API](https://docs.z-tools.top/plugin-api.html)）
+
 只收录普通插件可调用的公开 `window.ztools` 接口；不要推测或调用未列出的宿主内部接口。
 
 ## 基础 API

@@ -10,6 +10,8 @@ metadata:
 
 # ZTools 插件开发
 
+> 官方出处：[ZTools AI 插件开发指南](https://docs.z-tools.top/ai-plugin-guide.html)
+
 ZTools（跨平台桌面启动器）插件由四部分组成：**Web 前端页面**（负责 UI 与交互）、**Node.js 16.x CommonJS `preload.js`**（负责本地文件与系统能力）、**`plugin.json`**（声明元信息、入口与触发指令）以及全局 **`window.ztools` API**（调用宿主能力）。本文件只保留每次任务都需要的决策、流程与硬约束，具体字段和 API 签名按下方表格按需读取。
 
 ## 按需参考索引

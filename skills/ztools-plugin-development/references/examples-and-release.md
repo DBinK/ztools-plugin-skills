@@ -1,5 +1,7 @@
 # 任务模板、最小示例、发布清单与常见错误
 
+> 官方出处：[任务模板](https://docs.z-tools.top/ai-plugin-guide.html#%E4%BB%BB%E5%8A%A1%E6%A8%A1%E6%9D%BF) · [完整最小示例](https://docs.z-tools.top/ai-plugin-guide.html#%E5%AE%8C%E6%95%B4%E6%9C%80%E5%B0%8F%E7%A4%BA%E4%BE%8B) · [发布前检查清单](https://docs.z-tools.top/ai-plugin-guide.html#%E5%8F%91%E5%B8%83%E5%89%8D%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95) · [常见错误](https://docs.z-tools.top/ai-plugin-guide.html#%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF) · [给 AI 的输出格式建议](https://docs.z-tools.top/ai-plugin-guide.html#%E7%BB%99-ai-%E7%9A%84%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F%E5%BB%BA%E8%AE%AE)
+
 ## 任务模板
 
 ### 文本处理插件

@@ -1,5 +1,7 @@
 # 插件定时任务 API（`ztools.scheduledTasks`）
 
+> 官方出处：[插件定时任务 API](https://docs.z-tools.top/plugin-scheduled-tasks.html)
+
 每个任务由插件自定义 `code` 标识，唯一性限定在当前插件内。
 
 ## 快速接入

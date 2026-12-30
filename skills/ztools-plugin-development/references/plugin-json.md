@@ -1,5 +1,7 @@
 # plugin.json 配置规范
 
+> 官方出处：[plugin.json 配置](https://docs.z-tools.top/ai-plugin-guide.html#plugin-json-%E9%85%8D%E7%BD%AE)（独立页：[plugin.json](https://docs.z-tools.top/plugin-json.html)）
+
 `plugin.json` 定义插件如何与 ZTools 集成，是创建插件时首先编写的文件，必须为合法 JSON（无注释、无尾逗号）。
 
 ## 配置文件格式

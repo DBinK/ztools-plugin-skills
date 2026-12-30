@@ -1,5 +1,7 @@
 # AI API 与 Provider 开发参考
 
+> 官方出处：[AI API](https://docs.z-tools.top/ai-plugin-guide.html#ai-api) · [Provider API 与开发](https://docs.z-tools.top/ai-plugin-guide.html#provider-api-%E4%B8%8E%E5%BC%80%E5%8F%91)（独立页：[AI API](https://docs.z-tools.top/ai-api.html) · [Provider 开发指南](https://docs.z-tools.top/provider-development-guide.html)）
+
 AI 模型能力与 Provider（翻译、OCR）相互独立；AI 模型不属于 Provider。
 
 ## AI API

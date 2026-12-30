@@ -1,5 +1,7 @@
 # 交互、剪贴板、文件、Shell、浏览器与 FFmpeg API 参考
 
+> 官方出处：[公开 API 参考（剪贴板 / 文件 / Shell / 浏览器自动化 / FFmpeg）](https://docs.z-tools.top/ai-plugin-guide.html#%E5%89%AA%E8%B4%B4%E6%9D%BF-api)（独立页：[插件 API](https://docs.z-tools.top/plugin-api.html)）
+
 ## 模拟输入 API
 
 ### `ztools.sendInputEvent(event)`

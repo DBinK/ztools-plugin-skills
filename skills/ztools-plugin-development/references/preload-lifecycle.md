@@ -1,5 +1,7 @@
 # preload.js 开发规范与生命周期
 
+> 官方出处：[preload.js 开发规范](https://docs.z-tools.top/ai-plugin-guide.html#preload-js-%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83) · [生命周期和入口参数](https://docs.z-tools.top/ai-plugin-guide.html#%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%E5%92%8C%E5%85%A5%E5%8F%A3%E5%8F%82%E6%95%B0)（独立页：[preload.js](https://docs.z-tools.top/preload-js.html)）
+
 ## preload.js 开发规范
 
 `preload.js` 负责访问本地能力（Node.js 16.x 原生模块、Electron 渲染进程 API、可读的第三方 CommonJS 模块），必须遵循 CommonJS 规范：

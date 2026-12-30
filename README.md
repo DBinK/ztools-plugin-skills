@@ -1,12 +1,12 @@
 # ZTools Plugin Skills
 
-ZTools 是一款跨平台桌面启动器。本仓库提供符合 [Agent Skills](https://agentskills.io) 规范的渐进式披露 **ZTools 插件开发技能**，整理自官方文档仓库 [ZToolsCenter/ZTools-doc](https://github.com/ZToolsCenter/ZTools-doc)，将 2140 行的单页指南与后续新增的 3 篇独立文档重组为「精简主指令 + 按需参考文档」，避免每次激活时一次性塞入全部 API 文档。
+ZTools 是一款跨平台桌面启动器。本仓库提供符合 [Agent Skills](https://agentskills.io) 规范的渐进式披露 **ZTools 插件开发技能**，整理自官方文档仓库 [ZToolsCenter/ZTools-doc](https://github.com/ZToolsCenter/ZTools-doc)，将 2000+ 行的单页指南与后续新增的 3 篇独立文档重组为「精简主指令 + 按需参考文档」，避免每次激活时一次性塞入全部 API 文档。
 
 ## 改前 vs 改后
 
 | 维度 | 官方单页指南 | 本技能（渐进式披露） |
 | --- | --- | --- |
-| 首次激活上下文 | 一次性加载约 68 KB（2140 行） | 仅加载精简 `SKILL.md`（85 行） |
+| 首次激活上下文 | 一次性加载约 68 KB（2000+ 行） | 仅加载精简 `SKILL.md`（100 行以内） |
 | 细节获取 | 全量通读 | 按决策与任务类型读取对应 `references/*.md` |
 | 覆盖范围 | 截至 2026-09-10 的 AI 插件开发指南 | 额外整合 2026-09～2026-12 新增的定时任务、赞赏支付与开发者服务端 API |
 | 文档规范 | 单页平铺，含平台字段冲突与 VitePress 专属语法 | 标准 Markdown，统一顶层 `platform` 规范与单一主述结构 |
@@ -16,7 +16,7 @@ ZTools 是一款跨平台桌面启动器。本仓库提供符合 [Agent Skills](
 使用 `skills` CLI 安装：
 
 ```bash
-npx skills add DBinK/ztools-plugin-skills -g
+npx -y skills add DBinK/ztools-plugin-skills -g
 ```
 
 或将 `skills/ztools-plugin-development` 复制/软链到对应 Agent 的 skills 目录。安装后直接向 Agent 提问即可触发，例如：「帮我开发一个支持粘贴图片压缩的 ZTools 插件」。

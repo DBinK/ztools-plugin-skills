@@ -1,5 +1,7 @@
 # 插件赞赏支付与开发者服务端 API
 
+> 官方出处：[插件赞赏支付 API](https://docs.z-tools.top/plugin-payment.html) · [开发者服务端 API](https://docs.z-tools.top/developer-server-api.html)
+
 ## 一、插件赞赏支付 API
 
 仅适用于在 ZTools 客户端内的开发者管理入口（**ZTools 开发者工具 → 赞赏服务**）完成个人/企业认证并已审核上架的闭源插件，支付渠道为微信扫码支付（不提供退款、订阅扣款或自动发货 API）。需先创建商品并获取 `PR` 开头的 `productId`。
