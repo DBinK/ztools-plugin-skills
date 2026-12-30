@@ -85,14 +85,14 @@ window.exports = {
 };
 ```
 
-`window.exports` + `mode: "none"` 仅适合无界面插件或纯 preload 命令插件；在有 Vue/React/HTML 页面的插件中使用会绕开正常页面入口，可能导致窗口高度、生命周期和 `payload` 传递异常。
+`window.exports` + `mode: "none"` 仅适合无界面插件或纯 preload 命令插件：以 `features[].code` 作为对象 key，通过 `mode: "none"` 与 `args.enter(action)` 接收入口触发逻辑。在有 Vue/React/HTML 页面的 UI 插件中使用该模式会绕开正常页面入口，可能导致窗口高度、生命周期和 `payload` 传递异常。
 
 ### `LaunchParam` 字段
 
 | 字段 | 说明 |
 | --- | --- |
 | `payload` | 传递数据，例如搜索框文本、粘贴图片或文件信息 |
-| `type` | 命令类型，常见值为 `text`、`regex`、`over` |
+| `type` | 命令类型，常见值为 `text`、`regex`、`over`，也可对应 `img`、`files` 等触发类型 |
 | `code` | 触发的 Feature Code |
 
 ### 其他生命周期钩子

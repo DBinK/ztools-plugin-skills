@@ -111,16 +111,13 @@
 ## 事件 API
 
 ### `ztools.onPluginEnter(callback)`
-监听插件进入事件。
-- **callback**: `(param: LaunchParam) => void` - `LaunchParam` 含 `payload: any`、`type: 'text' | 'regex' | 'over'`、`code: string`（详见 [preload-lifecycle.md](preload-lifecycle.md)）。
+监听插件进入事件。`LaunchParam` 结构与入口规范详见本技能的 `references/preload-lifecycle.md`。
 
 ### `ztools.onPluginOut(callback)`
-监听插件退出事件。
-- **callback**: `(isKill: boolean) => void` - `isKill` 表示是否为强制退出（杀死进程）。
+监听插件退出事件（参数 `isKill: boolean` 表示是否强制结束进程）。用法详见本技能的 `references/preload-lifecycle.md`。
 
 ### `ztools.onPluginDetach(callback)`
-监听插件被分离为独立窗口的事件。
-- **callback**: `() => void`
+监听插件被分离为独立窗口的事件。用法详见本技能的 `references/preload-lifecycle.md`。
 
 ### `ztools.onMainPush(callback, selectCallback)`
 注册主搜索推送功能，无需进入插件即可在主搜索框展示候选结果。
@@ -292,7 +289,7 @@
 - **返回**: `Promise<object[]>`
 
 ### `ztools.dipToScreenPoint(point)`
-DIP 坐标转屏幕物理坐标。
+DIP（Device Independent Pixels，设备无关像素/逻辑像素）坐标转屏幕物理坐标。
 - **point**: `{ x: number, y: number }`
 - **返回**: `{ x: number, y: number }`
 
@@ -336,10 +333,10 @@ DIP 区域转屏幕物理区域。
 清除请求头配置。
 - **返回**: `boolean`
 
-## 工具注册 API（MCP）
+## 工具注册 API（MCP，Model Context Protocol）
 
 ### `ztools.registerTool(name, handler)`
-注册供 ZTools MCP 服务调用的插件工具。工具必须先在 `plugin.json.tools` 中声明（见 [plugin-json.md](plugin-json.md)）。
+注册供 ZTools MCP 服务调用的插件工具。工具必须先在 `plugin.json.tools` 中声明（见本技能的 `references/plugin-json.md`）。
 - **name**: `string` - 必须与 `plugin.json.tools` 中的 key 一致。
 - **handler**: `(input: object) => any | Promise<any>`
 - **返回**: `void`

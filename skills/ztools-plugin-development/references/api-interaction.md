@@ -198,7 +198,7 @@
 
 ## 浏览器自动化 API
 
-`ztools.zbrowser` 和 `ztools.ubrowser` 都返回新的链式 Builder 实例。调用 `run()` 时才创建或复用窗口并执行操作队列：
+ZTools 兼容部分 uTools 插件 API；`ztools.zbrowser`（推荐）与 `ztools.ubrowser`（uTools 兼容别名）都返回新的链式 Builder 实例。调用 `run()` 时才创建或复用窗口并执行操作队列：
 
 ```javascript
 const result = await ztools.zbrowser

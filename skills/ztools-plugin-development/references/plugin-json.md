@@ -33,11 +33,9 @@
 | `description` | `string` | 否 | 插件描述 |
 | `version` | `string` | 否 | 插件版本号 |
 | `platform` | `Array<'win32' \| 'darwin' \| 'linux'>` | 否 | 限制整个插件支持的平台；不填默认全平台支持。**仅写在顶层 `platform`，不要写进 `features[]`** |
-| `main` | `string` | 是 | 插件入口，可为相对 `plugin.json` 的 `.html` 路径或在线地址 |
+| `main` | `string` | 条件必填 | 与 `preload` 至少提供一个；有界面插件必填 `main`（相对 `plugin.json` 的 `.html` 路径或在线地址），纯后台插件可仅填 `preload` |
 | `logo` | `string` | 是 | 插件 Logo，必须为 `png` 或 `jpg` 文件 |
-| `preload` | `string` | 是 | 预加载脚本路径，可在其中调用 Node.js 与 Electron API |
-
-说明：对于无界面或最小形态插件，实际构建产物需至少包含 `main` 或 `preload` 中的一个入口。
+| `preload` | `string` | 条件必填 | 与 `main` 至少提供一个；纯后台插件必填 `preload`，可在其中调用 Node.js 与 Electron API |
 
 ## `tools` 工具声明（MCP）
 
@@ -72,7 +70,7 @@
 | `inputSchema` | `object` | 是 | 符合 JSON Schema 的输入结构 |
 | `outputSchema` | `object` | 否 | 工具输出结构 |
 
-工具声明只描述名称和数据结构，实际处理器仍需在 preload 中注册（详见 [api-core.md](api-core.md) 的 `ztools.registerTool`）。
+工具声明只描述名称和数据结构，实际处理器仍需在 preload 中注册（详见本技能的 `references/api-core.md` 的 `ztools.registerTool`）。
 
 ## `providers` Provider 声明
 
@@ -103,7 +101,7 @@
 | `label` | `string` | 否 | 设置页展示的名称；省略时使用插件名称 |
 | `description` | `string` | 否 | 设置页展示的说明 |
 
-完整注册、消费与选择规则见 [ai-provider.md](ai-provider.md)。
+完整注册、消费与选择规则见本技能的 `references/ai-provider.md`。
 
 ## 开发模式字段说明
 
@@ -112,15 +110,13 @@
 
 ## 插件应用功能字段（`features`）
 
-`features`（`Array<Feature>`，可选）定义插件支持的功能及其触发方式。
+`features`（`Array<Feature>`，可选）定义插件支持的功能及其触发方式（平台限制见顶层 `platform`，不写入 `features[]`）。
 
 | 字段 | 类型 | 说明 |
 | --- | --- | --- |
 | `code` | `string` | 功能唯一标识，用于区分不同功能，不得重复 |
 | `explain` | `string` | 功能说明，显示在搜索结果中 |
 | `cmds` | `Array<string \| RegexCmd \| OverCmd \| ImgCmd \| FilesCmd>` | 触发指令列表 |
-
-> **注意**：平台限制只放在 `plugin.json` 顶层 `platform` 字段，不要写入 `features[]`。
 
 ## 指令类型详解
 

@@ -231,7 +231,7 @@ ZTools 将翻译和 OCR 抽象为 Provider。插件可注册自己的 Provider�
 
 ### 声明与注册
 
-先在 `plugin.json.providers` 中声明（配置字段见 [plugin-json.md](plugin-json.md)），再在 `preload.js` 用相同的声明 `key` 调用 `ztools.registerProvider(key, handler)`：
+先在 `plugin.json.providers` 中声明（声明格式见本技能的 `references/plugin-json.md`），再在 `preload.js` 用相同的声明 `key` 调用 `ztools.registerProvider(key, handler)`：
 
 - **key**: `string` - 必须与 `plugin.json.providers` 中的 key 一致（每个 key 只能注册一个处理器）。
 - **handler**: `(input: object) => Promise<object>` - 返回符合对应 `type` 的结果。
